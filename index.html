@@ -164,6 +164,7 @@ select option{background:var(--surface);color:var(--text)}
   <div class="header">
     <div>
       <div class="logo">Acadence</div>
+      <div style="font-size:10px;font-weight:600;font-family:'Syne',sans-serif;color:var(--muted);letter-spacing:0.04em;margin-top:1px">Developed by ByteBasket Innovations</div>
       <div class="date-lbl" id="today-lbl"></div>
     </div>
     <button class="btn btn-secondary btn-sm" id="theme-btn" onclick="toggleTheme()">🌙</button>
@@ -237,6 +238,7 @@ select option{background:var(--surface);color:var(--text)}
       <div style="font-weight:600;font-size:15px;color:var(--text);margin-bottom:6px;font-family:var(--font-head)">About</div>
       Acadence helps you manage study sessions, track topics, and stay prepared for exams. All data is stored locally on your device.
       <div style="margin-top:10px;font-size:11px">Version 1.0.0 · No AI · No external services</div>
+      <div style="margin-top:8px;font-size:12px;font-weight:600;font-family:var(--font-head);color:var(--accent)">Developed by ByteBasket Innovations</div>
     </div>
   </div>
 </div>
@@ -264,6 +266,9 @@ select option{background:var(--surface);color:var(--text)}
 <div id="modal-overlay" class="hidden" onclick="closeModalIfOutside(event)">
   <div id="modal-sheet"></div>
 </div>
+
+<!-- FOOTER -->
+<div style="position:fixed;bottom:0;left:0;right:0;text-align:center;padding-bottom:3px;font-size:10px;font-weight:600;font-family:'Syne',sans-serif;color:var(--muted);letter-spacing:0.05em;z-index:49;pointer-events:none">Developed by ByteBasket Innovations</div>
 
 <!-- TOAST -->
 <div id="toast" class="hidden"></div>
